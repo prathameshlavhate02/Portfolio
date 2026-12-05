@@ -291,7 +291,6 @@
 
 })();
 
-<<<<<<< HEAD
 //certificates animation
 
 
@@ -439,6 +438,3 @@ document.addEventListener("DOMContentLoaded", function () {
   updateCertificates();
 
 });
-=======
-
->>>>>>> 41d46b813b04c1cc6919261f41e7cb20718421bd
